@@ -1,0 +1,6 @@
+{
+  "name": "15M VWAP Algo",
+  "description": "Intraday Trading Algorithm and Data Automation Agent executing the 15-Minute High/Low + VWAP strategy on the Nifty 50 universe with pre-market filtering, sector synchronization, live signal triggers, and risk management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
